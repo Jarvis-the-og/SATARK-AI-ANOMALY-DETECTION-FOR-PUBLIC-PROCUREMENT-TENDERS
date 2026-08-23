@@ -1,0 +1,23 @@
+[
+  {"tender_id": "2024/GEM/0231", "buyer": "Central Medical Stores Depot", "category": "Medical Consumables", "winner": "Vitalcare Supplies Pvt Ltd", "runner_up": "MedTrust Industries", "date": "2024-02-11"},
+  {"tender_id": "2024/GEM/0512", "buyer": "Central Medical Stores Depot", "category": "Medical Consumables", "winner": "MedTrust Industries", "runner_up": "Vitalcare Supplies Pvt Ltd", "date": "2024-05-19"},
+  {"tender_id": "2024/GEM/0788", "buyer": "Central Medical Stores Depot", "category": "Medical Consumables", "winner": "Vitalcare Supplies Pvt Ltd", "runner_up": "MedTrust Industries", "date": "2024-08-02"},
+  {"tender_id": "2025/GEM/0104", "buyer": "Central Medical Stores Depot", "category": "Medical Consumables", "winner": "MedTrust Industries", "runner_up": "Vitalcare Supplies Pvt Ltd", "date": "2025-01-14"},
+  {"tender_id": "2025/GEM/0399", "buyer": "Central Medical Stores Depot", "category": "Medical Consumables", "winner": "Vitalcare Supplies Pvt Ltd", "runner_up": "MedTrust Industries", "date": "2025-04-22"},
+  {"tender_id": "2025/GEM/0741", "buyer": "Central Medical Stores Depot", "category": "Medical Consumables", "winner": "MedTrust Industries", "runner_up": "Vitalcare Supplies Pvt Ltd", "date": "2025-07-30"},
+  {"tender_id": "2025/GEM/1050", "buyer": "Central Medical Stores Depot", "category": "Medical Consumables", "winner": "Vitalcare Supplies Pvt Ltd", "runner_up": "MedTrust Industries", "date": "2025-10-05"},
+  {"tender_id": "2026/GEM/0087", "buyer": "Central Medical Stores Depot", "category": "Medical Consumables", "winner": "MedTrust Industries", "runner_up": "Vitalcare Supplies Pvt Ltd", "date": "2026-01-11"},
+  {"tender_id": "2026/GEM/0512", "buyer": "Central Medical Stores Depot", "category": "Medical Consumables", "winner": "Vitalcare Supplies Pvt Ltd", "runner_up": "MedTrust Industries", "date": "2026-04-02"},
+  {"tender_id": "2026/GEM/0803", "buyer": "Central Medical Stores Depot", "category": "Medical Consumables", "winner": "MedTrust Industries", "runner_up": "Vitalcare Supplies Pvt Ltd", "date": "2026-06-18"},
+  {"tender_id": "2026/GEM/1002", "buyer": "Central Medical Stores Depot", "category": "Medical Consumables", "winner": "Vitalcare Supplies Pvt Ltd", "runner_up": "MedTrust Industries", "date": "2026-07-09"},
+  {"tender_id": "2023/GEM/0219", "buyer": "State Roads Authority", "category": "Bitumen & Road Materials", "winner": "Apex Infracon Ltd", "runner_up": "Highway Build Corp", "date": "2023-03-02"},
+  {"tender_id": "2023/GEM/0654", "buyer": "State Roads Authority", "category": "Bitumen & Road Materials", "winner": "Highway Build Corp", "runner_up": "Apex Infracon Ltd", "date": "2023-06-21"},
+  {"tender_id": "2024/GEM/0091", "buyer": "State Roads Authority", "category": "Bitumen & Road Materials", "winner": "Skyline Construction Co", "runner_up": "Apex Infracon Ltd", "date": "2024-01-30"},
+  {"tender_id": "2024/GEM/0447", "buyer": "State Roads Authority", "category": "Bitumen & Road Materials", "winner": "Apex Infracon Ltd", "runner_up": "Skyline Construction Co", "date": "2024-05-14"},
+  {"tender_id": "2025/GEM/0233", "buyer": "State Roads Authority", "category": "Bitumen & Road Materials", "winner": "Highway Build Corp", "runner_up": "Skyline Construction Co", "date": "2025-03-08"},
+  {"tender_id": "2025/GEM/0691", "buyer": "State Roads Authority", "category": "Bitumen & Road Materials", "winner": "Skyline Construction Co", "runner_up": "Apex Infracon Ltd", "date": "2025-07-19"},
+  {"tender_id": "2019/GEM/0044", "buyer": "National Informatics Directorate", "category": "IT Hardware", "winner": "Nova Systems India", "runner_up": "Bluewave Technologies", "date": "2019-02-27"},
+  {"tender_id": "2020/GEM/0301", "buyer": "National Informatics Directorate", "category": "IT Hardware", "winner": "Bluewave Technologies", "runner_up": "Nova Systems India", "date": "2020-04-15"},
+  {"tender_id": "2021/GEM/0522", "buyer": "National Informatics Directorate", "category": "IT Hardware", "winner": "Orion Data Solutions", "runner_up": "Nova Systems India", "date": "2021-06-11"},
+  {"tender_id": "2022/GEM/0198", "buyer": "National Informatics Directorate", "category": "IT Hardware", "winner": "Nova Systems India", "runner_up": "Orion Data Solutions", "date": "2022-02-24"}
+]

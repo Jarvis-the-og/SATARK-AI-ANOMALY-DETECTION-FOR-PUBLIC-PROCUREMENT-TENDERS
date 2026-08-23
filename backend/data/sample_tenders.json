@@ -1,0 +1,108 @@
+[
+  {
+    "id": "t-1148",
+    "tender_ref": "2026/GEM/1148",
+    "title": "Supply of Advanced Cardiac Monitoring Systems",
+    "buyer": "Central Medical Stores Depot",
+    "category": "Medical Consumables",
+    "estimated_value": 90000000,
+    "tender_text": "Clause 4.2 Eligibility: The bidder must have a minimum average annual turnover of Rs 50,00,00,000 (Rupees Fifty Crore) in each of the last three financial years.\nClause 5.1 Technical Specification: The monitor shall have a proprietary 15.6-inch OLED display identical to Model CM-9000 manufactured by MedTech Solutions, and only original MedTech Solutions-branded sensor probes shall be accepted; no equivalent shall be considered.\nClause 6.4 Experience: The bidder must have supplied at least 500 units of the exact model specified above to a single Government hospital in the last two years.\nClause 7.1 Delivery: Delivery within 21 days of purchase order across all specified locations.\nEstimated contract value: Rs 9,00,00,000 (Rupees Nine Crore).",
+    "bids": [
+      {"bidder": "MedTrust Industries", "amount": 8720000},
+      {"bidder": "Vitalcare Supplies Pvt Ltd", "amount": 8756000},
+      {"bidder": "CarePoint Devices Ltd", "amount": 11400000}
+    ],
+    "doc_flags": [
+      {
+        "id": "df-1",
+        "type": "restrictive_eligibility",
+        "severity": "high",
+        "clause_text": "The bidder must have a minimum average annual turnover of Rs 50,00,00,000 in each of the last three financial years.",
+        "trigger": "Turnover threshold is 5.6x the estimated contract value of Rs 9 crore, exceeding the CVC guidance ceiling of roughly twice the estimated value.",
+        "explanation": "A turnover bar this far above contract value has no operational justification and disqualifies smaller and first-time bidders capable of executing the contract."
+      },
+      {
+        "id": "df-2",
+        "type": "single_brand",
+        "severity": "high",
+        "clause_text": "Only original MedTech Solutions-branded sensor probes shall be accepted; no equivalent shall be considered.",
+        "trigger": "Brand-locked component requirement with no equivalent clause, naming a specific manufacturer.",
+        "explanation": "Naming a single brand with no 'or equivalent' clause is a textbook tailoring pattern that eliminates all other manufacturers regardless of functional equivalence."
+      },
+      {
+        "id": "df-3",
+        "type": "tailored_spec",
+        "severity": "medium",
+        "clause_text": "The bidder must have supplied at least 500 units of the exact model specified above to a single Government hospital in the last two years.",
+        "trigger": "Experience clause references the exact proprietary model named in the specification, not a generic capability requirement.",
+        "explanation": "Tying past-performance eligibility to the exact named model, rather than an equivalent product class, narrows the field to whoever has already supplied that model."
+      }
+    ],
+    "pattern_flags": [
+      {
+        "id": "pf-1",
+        "type": "price_clustering",
+        "severity": "high",
+        "metric": "Relative distance between two lowest bids",
+        "value": "0.41%",
+        "benchmark": "< 1% is flagged; typical competitive spread on this category is 4-8%",
+        "description": "L1 (MedTrust Industries) and L2 (Vitalcare Supplies) differ by only Rs 36,000 on a Rs 87 lakh bid, a gap far tighter than genuine independent pricing typically produces."
+      },
+      {
+        "id": "pf-2",
+        "type": "co_occurrence",
+        "severity": "high",
+        "metric": "L1/L2 alternation rate, same buyer and category",
+        "value": "11 of 11 tenders since 2024",
+        "benchmark": "Random alternation between two firms across 11 tenders is a low-probability event",
+        "description": "MedTrust Industries and Vitalcare Supplies have alternated as L1 and L2 on every one of the last 11 tenders from this buyer in this category since February 2024, consistent with a bid-rotation arrangement."
+      },
+      {
+        "id": "pf-3",
+        "type": "cover_bidding",
+        "severity": "medium",
+        "metric": "Coefficient of variation across all bids",
+        "value": "13.8%",
+        "benchmark": "Below 15% CV combined with one high outlier bid is a cover-bidding indicator",
+        "description": "CarePoint Devices' bid sits 30% above the other two, a pattern consistent with a cover bid submitted to create the appearance of competition."
+      }
+    ],
+    "risk_score": 82,
+    "risk_band": "high",
+    "status": "screened",
+    "created_at": "2026-07-14T09:12:00Z",
+    "model_version": "satark-doc-v0.1-groq-llama3.3-70b + satark-screen-v0.1"
+  },
+  {
+    "id": "t-0433",
+    "tender_ref": "2026/GEM/0433",
+    "title": "Supply of Office Stationery and Consumables",
+    "buyer": "Regional Revenue Office",
+    "category": "Office Supplies",
+    "estimated_value": 1800000,
+    "tender_text": "Clause 4.1 Eligibility: Bidder must have a minimum average annual turnover of Rs 20,00,000 in the last two financial years, or equivalent experience for new entities.\nClause 5.1 Specification: Standard A4 80 GSM copier paper, ISO 9001-certified suppliers preferred; equivalent products from any manufacturer meeting IS 12885 specification are acceptable.\nClause 6.1 Delivery: 15 days from purchase order, phased delivery accepted.\nEstimated contract value: Rs 18,00,000.",
+    "bids": [
+      {"bidder": "Sunrise Traders", "amount": 1690000},
+      {"bidder": "National Office Mart", "amount": 1745000},
+      {"bidder": "Prime Stationers", "amount": 1820000},
+      {"bidder": "Everyday Supplies Co", "amount": 1615000}
+    ],
+    "doc_flags": [],
+    "pattern_flags": [
+      {
+        "id": "pf-4",
+        "type": "price_clustering",
+        "severity": "low",
+        "metric": "Coefficient of variation across all bids",
+        "value": "5.1%",
+        "benchmark": "5-10% CV is typical for a competitively bid, low-differentiation category",
+        "description": "Bid spread is within the normal range observed for standardised office-supply tenders with four or more bidders."
+      }
+    ],
+    "risk_score": 12,
+    "risk_band": "low",
+    "status": "screened",
+    "created_at": "2026-08-02T11:40:00Z",
+    "model_version": "satark-doc-v0.1-groq-llama3.3-70b + satark-screen-v0.1"
+  }
+]
